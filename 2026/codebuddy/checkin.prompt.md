@@ -25,3 +25,10 @@ Answer using this structure:
 6. Next tiny commit
 
 Keep it practical, specific, and grounded in the repo.
+
+After your coaching response, update `2026/codebuddy/progress.md` by appending:
+- Date
+- Current goal
+- Best next step
+- Next tiny commit
+Keep the entry to 4-6 lines.
